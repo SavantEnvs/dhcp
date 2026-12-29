@@ -1,0 +1,9 @@
+project: savantenvs/dhcp
+target: dhcp-duid-fuzz
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dhcp-duid-fuzz/testsuite
+cmds:
+  - cmd: /mayhem/dhcp-duid-fuzz
+    libfuzzer: true
+    timeout: 5

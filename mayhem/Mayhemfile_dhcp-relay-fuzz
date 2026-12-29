@@ -1,0 +1,9 @@
+project: savantenvs/dhcp
+target: dhcp-relay-fuzz
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dhcp-relay-fuzz/testsuite
+cmds:
+  - cmd: /mayhem/dhcp-relay-fuzz
+    libfuzzer: true
+    timeout: 5

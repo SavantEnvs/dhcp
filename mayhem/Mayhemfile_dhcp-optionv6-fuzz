@@ -1,0 +1,9 @@
+project: savantenvs/dhcp
+target: dhcp-optionv6-fuzz
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dhcp-optionv6-fuzz/testsuite
+cmds:
+  - cmd: /mayhem/dhcp-optionv6-fuzz
+    libfuzzer: true
+    timeout: 5
